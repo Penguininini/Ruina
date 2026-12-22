@@ -31,6 +31,12 @@
     <WarningLevel>4</WarningLevel>
   </PropertyGroup>
   <ItemGroup>
+    <Reference Include="00HarmonyPreloader">
+      <HintPath>..\NormalInvitation\Assemblies\00HarmonyPreloader.dll</HintPath>
+    </Reference>
+    <Reference Include="0Harmony">
+      <HintPath>..\NormalInvitation\Assemblies\0Harmony.dll</HintPath>
+    </Reference>
     <Reference Include="10EnumExtender">
       <HintPath>..\NormalInvitation\Assemblies\1FrameworkAssemblies\10EnumExtender.dll</HintPath>
     </Reference>
@@ -38,7 +44,7 @@
       <HintPath>..\NormalInvitation\Assemblies\1FrameworkLoader.dll</HintPath>
     </Reference>
     <Reference Include="Assembly-CSharp">
-      <HintPath>..\..\..\..\..\Program Files (x86)\Steam\steamapps\common\Library Of Ruina\LibraryOfRuina_Data\Managed\Assembly-CSharp.dll</HintPath>
+      <HintPath>..\..\..\..\..\..\Program Files (x86)\Steam\steamapps\common\Library Of Ruina\LibraryOfRuina_Data\Managed\Assembly-CSharp.dll</HintPath>
     </Reference>
     <Reference Include="AutoKeywordUtil">
       <HintPath>..\NormalInvitation\Assemblies\1FrameworkAssemblies\AutoKeywordUtil.dll</HintPath>
@@ -48,6 +54,27 @@
     </Reference>
     <Reference Include="GameLogicHelperFramework">
       <HintPath>..\NormalInvitation\Assemblies\1FrameworkAssemblies\GameLogicHelperFramework.dll</HintPath>
+    </Reference>
+    <Reference Include="LoRLocalizationManager">
+      <HintPath>..\NormalInvitation\Assemblies\1FrameworkAssemblies\LoRLocalizationManager.dll</HintPath>
+    </Reference>
+    <Reference Include="Mono.Cecil">
+      <HintPath>..\NormalInvitation\Assemblies\Mono.Cecil.dll</HintPath>
+    </Reference>
+    <Reference Include="Mono.Cecil.Mdb">
+      <HintPath>..\NormalInvitation\Assemblies\Mono.Cecil.Mdb.dll</HintPath>
+    </Reference>
+    <Reference Include="Mono.Cecil.Pdb">
+      <HintPath>..\NormalInvitation\Assemblies\Mono.Cecil.Pdb.dll</HintPath>
+    </Reference>
+    <Reference Include="Mono.Cecil.Rocks">
+      <HintPath>..\NormalInvitation\Assemblies\Mono.Cecil.Rocks.dll</HintPath>
+    </Reference>
+    <Reference Include="MonoMod.RuntimeDetour">
+      <HintPath>..\NormalInvitation\Assemblies\MonoMod.RuntimeDetour.dll</HintPath>
+    </Reference>
+    <Reference Include="MonoMod.Utils">
+      <HintPath>..\NormalInvitation\Assemblies\MonoMod.Utils.dll</HintPath>
     </Reference>
     <Reference Include="System" />
     <Reference Include="System.Core" />
